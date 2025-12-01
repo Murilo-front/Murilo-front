@@ -21,4 +21,3 @@
 <img align="center" alt="Python" src="https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=Python&logoColor=white">
 </div><br><br>
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Murilo-front&show_icons=true&theme=merko)
