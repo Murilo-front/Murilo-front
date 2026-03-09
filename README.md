@@ -6,7 +6,7 @@
 
 | 🎓 Formação          | 💼 Experiência         |
 | --------------------- | --------------------- |
-|📌 Desenvolvimento WEB - Anhanguera <br>📘 Em andamento | 🗃️ Auxiliar administrátivo <br> 💻 Help desck <br> 🎯 Desenvolvedor Junior   |
+|📌 Desenvolvimento WEB - Anhanguera <br>📘 Em andamento | 🗃️ Auxiliar administrátivo <br> 💻 Help desk <br> 🎯 Desenvolvedor Junior   |
 
 ## 💻 Tecnologias
 
